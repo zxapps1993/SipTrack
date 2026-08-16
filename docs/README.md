@@ -7,5 +7,4 @@ Official legal pages for **SipTrack: Water Tracker**.
 - End User License Agreement: `eula.html`
 
 Developer: **ZX Apps**  
-Contact: **zxapps1993@gmail.com**  
-Bundle ID: `com.zxapps.siptrack`
+Contact: **zxapps1993@gmail.com**
